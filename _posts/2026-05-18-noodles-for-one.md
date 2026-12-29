@@ -1,7 +1,7 @@
 ---
 
 layout: recipe
-title:  "Noodles for One"
+title:  "One Noodles"
 image: noodles-for-one.jpg
 tags: veggie main
 
@@ -10,7 +10,7 @@ ingredients:
 - OR 0.5 red pepper, sliced, 0.5 pack mange tout or mushrooms
 - vegetable oil
 - ---
-- 1 clove garlc, minced
+- 1 clove garlic, minced
 - small piece ginger, minced
 - ---
 - 4 spring onions, sliced
