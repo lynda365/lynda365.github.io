@@ -2,7 +2,7 @@
 
 layout: recipe
 title:  "One Gochujang butter salmon"
-image: gochjang-butter-salmon.jpg
+image: gochujang-butter-salmon.jpg
 tags: veggie fish main
 
 ingredients:
