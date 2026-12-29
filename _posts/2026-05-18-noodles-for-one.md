@@ -2,8 +2,8 @@
 
 layout: recipe
 title:  "One Noodles"
-image: noodles-for-one.jpg
-tags: veggie main
+image: noodles.jpg
+tags: veggie fish main
 
 ingredients:
 - 100g chicken or prawns
